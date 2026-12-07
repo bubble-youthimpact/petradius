@@ -67,6 +67,8 @@ NAME_OVERRIDES = {
     # Bonded pair: Remi is female, Harley is male
     "Harley AND Remi": {"name": "Harley & Remi", "gender": "Male & Female"},
 }
+# Breed words that mark a pet as a cat (everything else is listed as a dog)
+CAT_BREED_WORDS = ("shorthair", "longhair", "medium hair", "himalayan", "siamese", "bobtail")
 FEATURED = ["aj", "rollie-pollie", "lili", "peppa-pug"]
 # Status column (optional, last column of the sheet): Available, Pending, Adopted, Unavailable...
 STATUS_ORDER = ["Available", "Pending", "Adopted", "Unavailable"]
@@ -134,7 +136,7 @@ def load_pets():
             story = (story + "\n\n" + traits).strip() if story else traits
             traits = ""
         sh = SHELTERS.get(clean(shelter).lower(), {"name": clean(shelter), "location": "", "url": ""})
-        pet_type = "Cat" if "shorthair" in breed.lower() else "Dog"
+        pet_type = "Cat" if any(k in breed.lower() for k in CAT_BREED_WORDS) else "Dog"
         slug = slugify(ov.get("name", name))
         if slug in seen:
             slug = f"{slug}-{slugify(sh['name'])}"
@@ -669,7 +671,7 @@ def about():
 def pets_index():
     p = "../"
     cards = "\n".join(pet_card(x, p) for x in PETS)
-    ages = [a for a in ["Puppy", "Young", "Adult", "Senior"] if any(x["age"] == a for x in PETS)]
+    ages = [a for a in ["Puppy", "Kitten", "Young", "Adult", "Senior"] if any(x["age"] == a for x in PETS)]
     shelters = sorted({x["shelter"] for x in PETS if x["shelter"]})
     age_opts = "".join(f'<option value="{a.lower()}">{a}</option>' for a in ages)
     sh_opts = "".join(f'<option value="{slugify(n)}">{e(n)}</option>' for n in shelters)
