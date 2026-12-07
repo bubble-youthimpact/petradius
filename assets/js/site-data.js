@@ -280,6 +280,420 @@ export const PETS = [
     "meta": "Adult · Male · Pasadena, CA"
   },
   {
+    "slug": "baja-blast",
+    "name": "Baja Blast",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/baja-blast.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "boston",
+    "name": "Boston",
+    "breed": "Hound Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/boston.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "newhart",
+    "name": "Newhart",
+    "breed": "Labrador Retriever & Cattle Dog",
+    "type": "Dog",
+    "img": "assets/img/pets/newhart.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "riggins",
+    "name": "Riggins",
+    "breed": "Boxer Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/riggins.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "smiles",
+    "name": "Smiles",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/smiles.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "abby-cadabby",
+    "name": "Abby Cadabby",
+    "breed": "Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/abby-cadabby.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
+    "slug": "alfred",
+    "name": "Alfred",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/alfred.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "apollo",
+    "name": "Apollo",
+    "breed": "American Staffordshire Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/apollo.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "archo",
+    "name": "Archo",
+    "breed": "Alaskan Malamute Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/archo.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "axl",
+    "name": "Axl",
+    "breed": "American Staffordshire Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/axl.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "bailey",
+    "name": "Bailey",
+    "breed": "Red Heeler & Rottweiler",
+    "type": "Dog",
+    "img": "assets/img/pets/bailey.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "banana",
+    "name": "Banana",
+    "breed": "Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/banana.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "barat",
+    "name": "Barat",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/barat.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "belinda-carlisle",
+    "name": "Belinda Carlisle",
+    "breed": "Australian Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/belinda-carlisle.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "bingo",
+    "name": "Bingo",
+    "breed": "Red Heeler Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/bingo.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "boba-best-friends-animal-sanctuary",
+    "name": "Boba",
+    "breed": "American Staffordshire Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/boba-best-friends-animal-sanctuary.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "bodie",
+    "name": "Bodie",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/bodie.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "bonnie",
+    "name": "Bonnie",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/bonnie.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "brad",
+    "name": "Brad",
+    "breed": "Basset Hound & Belgian Malinois",
+    "type": "Dog",
+    "img": "assets/img/pets/brad.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "brahms",
+    "name": "Brahms",
+    "breed": "Boxer Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/brahms.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "bravo",
+    "name": "Bravo",
+    "breed": "Shepherd & Chocolate Labrador Retriever",
+    "type": "Dog",
+    "img": "assets/img/pets/bravo.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "brinley",
+    "name": "Brinley",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/brinley.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
+    "slug": "broccoli",
+    "name": "Broccoli",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/broccoli.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
+    "slug": "buddy",
+    "name": "Buddy",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/buddy.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "buffy",
+    "name": "Buffy",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/buffy.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "bug",
+    "name": "Bug",
+    "breed": "Chinese Shar-Pei Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/bug.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "buzz-lightyear",
+    "name": "Buzz Lightyear",
+    "breed": "American Staffordshire Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/buzz-lightyear.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "caboodle",
+    "name": "Caboodle",
+    "breed": "Husky & Cattle Dog",
+    "type": "Dog",
+    "img": "assets/img/pets/caboodle.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "caine",
+    "name": "Caine",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/caine.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "cameron",
+    "name": "Cameron",
+    "breed": "American Pit Bull Terrier & Black Labrador Retriever",
+    "type": "Dog",
+    "img": "assets/img/pets/cameron.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "camo",
+    "name": "Camo",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/camo.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "caravel",
+    "name": "Caravel",
+    "breed": "American Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/caravel.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
+    "slug": "cedar",
+    "name": "Cedar",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/cedar.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "chad",
+    "name": "Chad",
+    "breed": "Basset Hound & Belgian Malinois",
+    "type": "Dog",
+    "img": "assets/img/pets/chad.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "chai",
+    "name": "Chai",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/chai.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
+    "slug": "charizard",
+    "name": "Charizard",
+    "breed": "Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/charizard.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Kanab, UT"
+  },
+  {
+    "slug": "charlie",
+    "name": "Charlie",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/charlie.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "chavez",
+    "name": "Chavez",
+    "breed": "American Staffordshire Terrier & Boxer",
+    "type": "Dog",
+    "img": "assets/img/pets/chavez.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "cheyenne",
+    "name": "Cheyenne",
+    "breed": "American Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/cheyenne.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "chickadee",
+    "name": "Chickadee",
+    "breed": "Labrador Retriever & Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/chickadee.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "chuck",
+    "name": "Chuck",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/chuck.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "cinnamon",
+    "name": "Cinnamon",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/cinnamon.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "clementine",
+    "name": "Clementine",
+    "breed": "Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/clementine.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "clyde",
+    "name": "Clyde",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/clyde.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "coal",
+    "name": "Coal",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/coal.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "cordelia",
+    "name": "Cordelia",
+    "breed": "Plott Hound",
+    "type": "Dog",
+    "img": "assets/img/pets/cordelia.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
     "slug": "poppy",
     "name": "Poppy",
     "breed": "Beagle & Chihuahua Mix",

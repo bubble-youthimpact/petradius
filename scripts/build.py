@@ -53,6 +53,8 @@ SHELTERS = {
     "pets in need": {"name": "Pets In Need", "location": "Redwood City, CA", "url": "https://www.petsinneed.org"},
     "pasedena humane": {"name": "Pasadena Humane", "location": "Pasadena, CA", "url": "https://pasadenahumane.org"},
     "pasadena humane": {"name": "Pasadena Humane", "location": "Pasadena, CA", "url": "https://pasadenahumane.org"},
+    "best friends animal sanctuary": {"name": "Best Friends Animal Sanctuary", "location": "Kanab, UT",
+                                      "url": "https://bestfriends.org/adopt/adopt-our-sanctuary/dogs"},
 }
 
 # Small clean-ups for typos / missing columns in the sheet
@@ -487,6 +489,7 @@ REGIONS = {
     "Tustin, CA": "Orange County", "Irvine, CA": "Orange County", "Laguna Beach, CA": "Orange County",
     "Los Angeles, CA": "Los Angeles County", "Pasadena, CA": "Los Angeles County",
     "Redwood City, CA": "Bay Area",
+    "Kanab, UT": "Utah",
 }
 
 
