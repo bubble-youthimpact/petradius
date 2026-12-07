@@ -694,6 +694,456 @@ export const PETS = [
     "meta": "Senior · Female · Kanab, UT"
   },
   {
+    "slug": "bahama-mama",
+    "name": "Bahama Mama",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/bahama-mama.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "champagne",
+    "name": "Champagne",
+    "breed": "Himalayan",
+    "type": "Cat",
+    "img": "assets/img/pets/champagne.webp",
+    "status": "Available",
+    "meta": "Adult · Kanab, UT"
+  },
+  {
+    "slug": "blur",
+    "name": "Blur",
+    "breed": "Domestic Longhair",
+    "type": "Cat",
+    "img": "assets/img/pets/blur.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "braille",
+    "name": "Braille",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/braille.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "hip",
+    "name": "Hip",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/hip.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "lila",
+    "name": "Lila",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/lila.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "maya",
+    "name": "Maya",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/maya.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "astrid",
+    "name": "Astrid",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/astrid.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Kanab, UT"
+  },
+  {
+    "slug": "balsamic",
+    "name": "Balsamic",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/balsamic.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "bucatini",
+    "name": "Bucatini",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/bucatini.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "frito",
+    "name": "Frito",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/frito.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "jett",
+    "name": "Jett",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/jett.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "junie",
+    "name": "Junie",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/junie.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "pfeiffer",
+    "name": "Pfeiffer",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/pfeiffer.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "pfennig",
+    "name": "Pfennig",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/pfennig.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "sidequest",
+    "name": "Sidequest",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/sidequest.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "tabloid",
+    "name": "Tabloid",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/tabloid.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "tsunami",
+    "name": "Tsunami",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/tsunami.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "velcro",
+    "name": "Velcro",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/velcro.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "ventura",
+    "name": "Ventura",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/ventura.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "bandana",
+    "name": "Bandana",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/bandana.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "haze",
+    "name": "Haze",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/haze.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "lucy-gray",
+    "name": "Lucy Gray",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/lucy-gray.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "mylene",
+    "name": "Mylene",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/mylene.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "craig",
+    "name": "Craig",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/craig.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "gayle",
+    "name": "Gayle",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/gayle.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "taurus",
+    "name": "Taurus",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/taurus.webp",
+    "status": "Available",
+    "meta": "Young · Male · Kanab, UT"
+  },
+  {
+    "slug": "calabaza",
+    "name": "Calabaza",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/calabaza.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "gamboge",
+    "name": "Gamboge",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/gamboge.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "sarasota",
+    "name": "Sarasota",
+    "breed": "Domestic Longhair",
+    "type": "Cat",
+    "img": "assets/img/pets/sarasota.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "teakwood",
+    "name": "Teakwood",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/teakwood.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "yam",
+    "name": "Yam",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/yam.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "gingerbread",
+    "name": "Gingerbread",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/gingerbread.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "lancelot",
+    "name": "Lancelot",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/lancelot.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "link",
+    "name": "Link",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/link.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "rivet",
+    "name": "Rivet",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/rivet.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "rushmore",
+    "name": "Rushmore",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/rushmore.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "niffler",
+    "name": "Niffler",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/niffler.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "bourbon",
+    "name": "Bourbon",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/bourbon.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "clove",
+    "name": "Clove",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/clove.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Kanab, UT"
+  },
+  {
+    "slug": "cornucopia",
+    "name": "Cornucopia",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/cornucopia.webp",
+    "status": "Available",
+    "meta": "Young · Female · Kanab, UT"
+  },
+  {
+    "slug": "demiguise",
+    "name": "Demiguise",
+    "breed": "Siamese",
+    "type": "Cat",
+    "img": "assets/img/pets/demiguise.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "equinox",
+    "name": "Equinox",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/equinox.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "erie",
+    "name": "Erie",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/erie.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "graphorn",
+    "name": "Graphorn",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/graphorn.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "hershel",
+    "name": "Hershel",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/hershel.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Kanab, UT"
+  },
+  {
+    "slug": "jianni",
+    "name": "Jianni",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/jianni.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "jovanny",
+    "name": "Jovanny",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/jovanny.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
+    "slug": "layne",
+    "name": "Layne",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/layne.webp",
+    "status": "Available",
+    "meta": "Kitten · Female · Kanab, UT"
+  },
+  {
+    "slug": "michigan",
+    "name": "Michigan",
+    "breed": "Domestic Shorthair",
+    "type": "Cat",
+    "img": "assets/img/pets/michigan.webp",
+    "status": "Available",
+    "meta": "Kitten · Male · Kanab, UT"
+  },
+  {
     "slug": "poppy",
     "name": "Poppy",
     "breed": "Beagle & Chihuahua Mix",
