@@ -294,6 +294,12 @@ RESOURCES = [
      "canine-separation-anxiety", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7521022/"),
     ("video", "How To Teach Your Dog The Basics", "Training your dog is important, and there are some basics every dog should know. In this video I show you how to train your dog the basic commands.",
      "dog-training-basics", "https://www.youtube.com/watch?v=lUzcA9qa_P8"),
+    ("video", "New Dog Owner Guide", "A starting point from Primal Canine for anyone who has just adopted a dog, covering what to focus on as your new companion settles in.",
+     "new-dog-owner-guide", "https://www.youtube.com/watch?v=OS7rLp_8NQc"),
+    ("video", "New Puppy Survival Guide: The First 24 Hours", "Trainer Zak George brings home a new puppy and walks through the first day together, the opening episode of a series built on positive-reinforcement training.",
+     "new-puppy-first-24-hours", "https://www.youtube.com/watch?v=zt3AVydlc2g"),
+    ("video", "Rescue Dog\u2019s First Day & First Week: What No One Tells You", "A day-by-day look from Rescue Dogs 101 at the first seven days with a newly adopted rescue dog, with tips to make the move into a new home calmer and safer.",
+     "rescue-dog-first-week", "https://www.youtube.com/watch?v=MxDI2Le13WQ"),
 ]
 
 # ----------------------------------------------------------------------
