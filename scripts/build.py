@@ -55,6 +55,8 @@ SHELTERS = {
     "pasadena humane": {"name": "Pasadena Humane", "location": "Pasadena, CA", "url": "https://pasadenahumane.org"},
     "best friends animal sanctuary": {"name": "Best Friends Animal Sanctuary", "location": "Kanab, UT",
                                       "url": "https://bestfriends.org/adopt/adopt-our-sanctuary/dogs"},
+    "wags and walks": {"name": "Wags and Walks", "location": "Los Angeles, CA",
+                       "url": "https://www.wagsandwalks.org/available-dogs-la"},
 }
 
 # Small clean-ups for typos / missing columns in the sheet
@@ -142,6 +144,9 @@ def load_pets():
         slug = slugify(ov.get("name", name))
         if slug in seen:
             slug = f"{slug}-{slugify(sh['name'])}"
+        base, n = slug, 2
+        while slug in seen:
+            slug, n = f"{base}-{n}", n + 1
         seen.add(slug)
         med = parse_medical(medical)
         pets.append({
