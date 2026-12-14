@@ -46,15 +46,6 @@ export const PETS = [
     "meta": "Adult · Male · Tustin, CA"
   },
   {
-    "slug": "cocoa",
-    "name": "Cocoa",
-    "breed": "Chihuahua",
-    "type": "Dog",
-    "img": "assets/img/pets/cocoa.webp",
-    "status": "Available",
-    "meta": "Puppy · Female · Tustin, CA"
-  },
-  {
     "slug": "drake",
     "name": "Drake",
     "breed": "Terrier",
@@ -172,15 +163,6 @@ export const PETS = [
     "meta": "Adult · Female · Laguna Beach, CA"
   },
   {
-    "slug": "chiqi",
-    "name": "Chiqi",
-    "breed": "Alaskan Husky",
-    "type": "Dog",
-    "img": "assets/img/pets/chiqi.webp",
-    "status": "Available",
-    "meta": "Adult · Female · Los Angeles, CA"
-  },
-  {
     "slug": "artie",
     "name": "Artie",
     "breed": "German Shepherd Mix",
@@ -226,15 +208,6 @@ export const PETS = [
     "meta": "Adult · Female · Pasadena, CA"
   },
   {
-    "slug": "saba",
-    "name": "Saba",
-    "breed": "German Shepherd",
-    "type": "Dog",
-    "img": "assets/img/pets/saba.webp",
-    "status": "Available",
-    "meta": "Senior · Female · Pasadena, CA"
-  },
-  {
     "slug": "whimsy",
     "name": "Whimsy",
     "breed": "German Shepherd",
@@ -258,24 +231,6 @@ export const PETS = [
     "breed": "American Pit Bull Terrier",
     "type": "Dog",
     "img": "assets/img/pets/rocco.webp",
-    "status": "Available",
-    "meta": "Adult · Male · Pasadena, CA"
-  },
-  {
-    "slug": "ella",
-    "name": "Ella",
-    "breed": "German Shepherd",
-    "type": "Dog",
-    "img": "assets/img/pets/ella.webp",
-    "status": "Available",
-    "meta": "Senior · Female · Pasadena, CA"
-  },
-  {
-    "slug": "disco",
-    "name": "Disco",
-    "breed": "German Shepherd",
-    "type": "Dog",
-    "img": "assets/img/pets/disco.webp",
     "status": "Available",
     "meta": "Adult · Male · Pasadena, CA"
   },
@@ -1144,6 +1099,15 @@ export const PETS = [
     "meta": "Kitten · Male · Kanab, UT"
   },
   {
+    "slug": "cocoa",
+    "name": "Cocoa",
+    "breed": "Chihuahua",
+    "type": "Dog",
+    "img": "assets/img/pets/cocoa.webp",
+    "status": "Unavailable",
+    "meta": "Puppy · Female · Tustin, CA"
+  },
+  {
     "slug": "poppy",
     "name": "Poppy",
     "breed": "Beagle & Chihuahua Mix",
@@ -1151,6 +1115,42 @@ export const PETS = [
     "img": "assets/img/pets/poppy.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Laguna Beach, CA"
+  },
+  {
+    "slug": "chiqi",
+    "name": "Chiqi",
+    "breed": "Alaskan Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/chiqi.webp",
+    "status": "Unavailable",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "saba",
+    "name": "Saba",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/saba.webp",
+    "status": "Unavailable",
+    "meta": "Senior · Female · Pasadena, CA"
+  },
+  {
+    "slug": "ella",
+    "name": "Ella",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/ella.webp",
+    "status": "Unavailable",
+    "meta": "Senior · Female · Pasadena, CA"
+  },
+  {
+    "slug": "disco",
+    "name": "Disco",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/disco.webp",
+    "status": "Unavailable",
+    "meta": "Adult · Male · Pasadena, CA"
   },
   {
     "slug": "hamlet",

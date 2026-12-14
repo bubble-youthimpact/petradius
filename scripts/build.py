@@ -119,7 +119,9 @@ def load_pets():
         status = clean(row[11]).title() if len(row) > 11 else ""
         status = status or "Available"
         row = (row + [""] * 11)[:11]
-        name, breed, age, gender, story, _img, medical, traits, shelter, hours, _extra = row
+        name, breed, age, gender, story, _img, medical, traits, shelter, hours, link = row
+        # The "Image URL" column holds a link to the pet's own page on the shelter's site, when known
+        link = link.strip() if link.strip().startswith("http") else ""
         name = clean(name)
         if not name:
             continue
@@ -147,7 +149,7 @@ def load_pets():
             "age": age, "sex": gender, "location": sh["location"],
             "medical": med.get("medical", ""), "color": med.get("color", ""), "weight": med.get("weight", ""),
             "characteristics": traits, "story": story,
-            "shelter": sh["name"], "shelter_location": sh["location"], "shelter_url": sh["url"],
+            "shelter": sh["name"], "shelter_location": sh["location"], "shelter_url": sh["url"], "listing_url": link,
             "hours": clean(hours),
             "photo": find_photo(slug),
             "status": status,
@@ -772,8 +774,8 @@ def pet_article(pet):
             pet["status"], f"{e(pet['name'])} is no longer listed as available by {e(pet['shelter'] or 'the shelter')}. Contact the shelter to check, or meet other pets looking for homes.")
         status_html = (f'<div class="status-note status-{slugify(pet["status"])}"><strong>{e(pet["status"])}</strong>'
                        f'<span>{msg}</span><a href="{p}pets/">See available pets</a></div>')
-    if pet["shelter_url"]:
-        cta = f'<a class="btn btn-primary btn-block" href="{e(pet["shelter_url"])}" target="_blank" rel="noopener">Visit shelter</a>'
+    if pet.get("listing_url") or pet["shelter_url"]:
+        cta = f'<a class="btn btn-primary btn-block" href="{e(pet.get("listing_url") or pet["shelter_url"])}" target="_blank" rel="noopener">Visit shelter</a>'
     else:
         cta = f'<a class="btn btn-primary btn-block" href="{p}contact/">Ask about {e(pet["name"])}</a>'
 
