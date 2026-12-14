@@ -161,7 +161,11 @@ def load_pets():
 
 
 def pet_img(pet):
-    return pet["photo"] or f"assets/img/pets/placeholder-{pet['type'].lower()}.webp"
+    if pet["photo"]:
+        return pet["photo"]
+    # Pets no longer listed get a "Photo unavailable" image instead of "Photo coming soon"
+    suffix = "" if pet["status"] == "Available" else "-unavailable"
+    return f"assets/img/pets/placeholder-{pet['type'].lower()}{suffix}.webp"
 
 
 PETS = load_pets()
@@ -728,6 +732,7 @@ def pets_index():
         <div class="pet-grid">
 {cards}
         </div>
+        <script>/* Show pets in a new random order on every visit */(function(){{var g=document.currentScript.previousElementSibling,c=Array.prototype.slice.call(g.children);for(var i=c.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1)),t=c[i];c[i]=c[j];c[j]=t;}}c.forEach(function(x){{g.appendChild(x);}});}})();</script>
         <div class="show-more-wrap">
           <button type="button" class="btn btn-ghost show-more" id="show-more" hidden>Show more pets {icon('chevron-down')}</button>
         </div>

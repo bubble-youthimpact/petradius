@@ -1157,7 +1157,7 @@ export const PETS = [
     "name": "Hamlet",
     "breed": "Shepherd (Mixed)",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Male · Irvine, CA"
   },
@@ -1166,7 +1166,7 @@ export const PETS = [
     "name": "Laila",
     "breed": "Domestic Shorthair",
     "type": "Cat",
-    "img": "assets/img/pets/placeholder-cat.webp",
+    "img": "assets/img/pets/placeholder-cat-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Irvine, CA"
   },
@@ -1175,7 +1175,7 @@ export const PETS = [
     "name": "Catino",
     "breed": "Domestic Shorthair",
     "type": "Cat",
-    "img": "assets/img/pets/placeholder-cat.webp",
+    "img": "assets/img/pets/placeholder-cat-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Male · Irvine, CA"
   },
@@ -1184,7 +1184,7 @@ export const PETS = [
     "name": "Dusty",
     "breed": "Domestic Shorthair",
     "type": "Cat",
-    "img": "assets/img/pets/placeholder-cat.webp",
+    "img": "assets/img/pets/placeholder-cat-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Irvine, CA"
   },
@@ -1193,7 +1193,7 @@ export const PETS = [
     "name": "Tux",
     "breed": "Domestic Shorthair",
     "type": "Cat",
-    "img": "assets/img/pets/placeholder-cat.webp",
+    "img": "assets/img/pets/placeholder-cat-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Irvine, CA"
   },
@@ -1202,7 +1202,7 @@ export const PETS = [
     "name": "Dave",
     "breed": "Boxer",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Irvine, CA"
   },
@@ -1211,7 +1211,7 @@ export const PETS = [
     "name": "Wolf",
     "breed": "Siberian Husky",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Irvine, CA"
   },
@@ -1220,7 +1220,7 @@ export const PETS = [
     "name": "Icey",
     "breed": "German Shepherd Dog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Young · Female · Irvine, CA"
   },
@@ -1229,7 +1229,7 @@ export const PETS = [
     "name": "Nero",
     "breed": "Labrador Retriever",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Male · Irvine, CA"
   },
@@ -1238,7 +1238,7 @@ export const PETS = [
     "name": "Cupcake",
     "breed": "Domestic Shorthair",
     "type": "Cat",
-    "img": "assets/img/pets/placeholder-cat.webp",
+    "img": "assets/img/pets/placeholder-cat-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Irvine, CA"
   },
@@ -1247,7 +1247,7 @@ export const PETS = [
     "name": "Asher",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Male · Tustin, CA"
   },
@@ -1256,7 +1256,7 @@ export const PETS = [
     "name": "Mischief",
     "breed": "Chihuahua / Mixed Breed",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Male · Tustin, CA"
   },
@@ -1265,7 +1265,7 @@ export const PETS = [
     "name": "Austin",
     "breed": "Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1274,7 +1274,7 @@ export const PETS = [
     "name": "Ben",
     "breed": "French Bulldog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1283,7 +1283,7 @@ export const PETS = [
     "name": "Boba",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Tustin, CA"
   },
@@ -1292,7 +1292,7 @@ export const PETS = [
     "name": "Bugsy",
     "breed": "Beagle",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1301,7 +1301,7 @@ export const PETS = [
     "name": "Gregory",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1310,7 +1310,7 @@ export const PETS = [
     "name": "Happy",
     "breed": "Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1319,7 +1319,7 @@ export const PETS = [
     "name": "Jane",
     "breed": "German Shepherd Dog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Tustin, CA"
   },
@@ -1328,7 +1328,7 @@ export const PETS = [
     "name": "Kira",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1337,7 +1337,7 @@ export const PETS = [
     "name": "Leia",
     "breed": "Dachshund",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Tustin, CA"
   },
@@ -1346,7 +1346,7 @@ export const PETS = [
     "name": "Lemon",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1355,7 +1355,7 @@ export const PETS = [
     "name": "Maeve",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1364,7 +1364,7 @@ export const PETS = [
     "name": "Nala",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1373,7 +1373,7 @@ export const PETS = [
     "name": "Nena",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1382,7 +1382,7 @@ export const PETS = [
     "name": "Peep",
     "breed": "Miniature Dachshund",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Tustin, CA"
   },
@@ -1391,7 +1391,7 @@ export const PETS = [
     "name": "Pumpkin",
     "breed": "Miniature Pinscher",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Tustin, CA"
   },
@@ -1400,7 +1400,7 @@ export const PETS = [
     "name": "Robert",
     "breed": "Pug",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1409,7 +1409,7 @@ export const PETS = [
     "name": "Sullivan",
     "breed": "Yorkshire Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Tustin, CA"
   },
@@ -1418,7 +1418,7 @@ export const PETS = [
     "name": "Truffle",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Tustin, CA"
   },
@@ -1427,7 +1427,7 @@ export const PETS = [
     "name": "Zella",
     "breed": "French Bulldog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Tustin, CA"
   },
@@ -1436,7 +1436,7 @@ export const PETS = [
     "name": "Clay",
     "breed": "Siberian Husky",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1445,7 +1445,7 @@ export const PETS = [
     "name": "Alfredo",
     "breed": "American Bulldog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1454,7 +1454,7 @@ export const PETS = [
     "name": "Chico",
     "breed": "Terrier/Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Tustin, CA"
   },
@@ -1463,7 +1463,7 @@ export const PETS = [
     "name": "Mimi",
     "breed": "Pit Bull Mix",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Tustin, CA"
   },
@@ -1472,7 +1472,7 @@ export const PETS = [
     "name": "Butter Bean",
     "breed": "Pug & Chihuahua Mix",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Laguna Beach, CA"
   },
@@ -1481,7 +1481,7 @@ export const PETS = [
     "name": "Boyd",
     "breed": "German Shepherd Dog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Laguna Beach, CA"
   },
@@ -1490,7 +1490,7 @@ export const PETS = [
     "name": "Lucy",
     "breed": "German Shepherd Dog",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Los Angeles, CA"
   },
@@ -1499,7 +1499,7 @@ export const PETS = [
     "name": "Kai",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Los Angeles, CA"
   },
@@ -1508,7 +1508,7 @@ export const PETS = [
     "name": "Ron",
     "breed": "American Staffordshire Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1517,7 +1517,7 @@ export const PETS = [
     "name": "Frida",
     "breed": "Staffordshire Bull Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Los Angeles, CA"
   },
@@ -1526,7 +1526,7 @@ export const PETS = [
     "name": "Titan",
     "breed": "Boxer",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1535,7 +1535,7 @@ export const PETS = [
     "name": "Estella",
     "breed": "Labrador Retriever",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Senior · Female · Los Angeles, CA"
   },
@@ -1544,7 +1544,7 @@ export const PETS = [
     "name": "Pippen",
     "breed": "Chihuahua",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1553,7 +1553,7 @@ export const PETS = [
     "name": "Sasha",
     "breed": "Pit Bull Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Los Angeles, CA"
   },
@@ -1562,7 +1562,7 @@ export const PETS = [
     "name": "Bueller",
     "breed": "German Shepherd",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1571,7 +1571,7 @@ export const PETS = [
     "name": "Midas",
     "breed": "Pit Bull Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1580,7 +1580,7 @@ export const PETS = [
     "name": "Zeus",
     "breed": "Boxer",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1589,7 +1589,7 @@ export const PETS = [
     "name": "Racco",
     "breed": "Skye Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Male · Los Angeles, CA"
   },
@@ -1598,7 +1598,7 @@ export const PETS = [
     "name": "Coco",
     "breed": "Chow Chow",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Redwood City, CA"
   },
@@ -1607,7 +1607,7 @@ export const PETS = [
     "name": "Nani",
     "breed": "Husky",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Redwood City, CA"
   },
@@ -1616,7 +1616,7 @@ export const PETS = [
     "name": "Edwin",
     "breed": "Jack Russell Terrier Mix",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Male · Redwood City, CA"
   },
@@ -1625,7 +1625,7 @@ export const PETS = [
     "name": "Marigold",
     "breed": "Poodle Mix",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Redwood City, CA"
   },
@@ -1634,7 +1634,7 @@ export const PETS = [
     "name": "Coconut",
     "breed": "Husky",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Redwood City, CA"
   },
@@ -1643,7 +1643,7 @@ export const PETS = [
     "name": "Chloe",
     "breed": "Pit Bull Terrier Mix",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Puppy · Female · Redwood City, CA"
   },
@@ -1652,7 +1652,7 @@ export const PETS = [
     "name": "Missy",
     "breed": "Cane Corso",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Redwood City, CA"
   },
@@ -1661,7 +1661,7 @@ export const PETS = [
     "name": "Chica",
     "breed": "Pit Bull Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Pasadena, CA"
   },
@@ -1670,7 +1670,7 @@ export const PETS = [
     "name": "Monica",
     "breed": "American Pit Bull Terrier",
     "type": "Dog",
-    "img": "assets/img/pets/placeholder-dog.webp",
+    "img": "assets/img/pets/placeholder-dog-unavailable.webp",
     "status": "Unavailable",
     "meta": "Adult · Female · Pasadena, CA"
   }
