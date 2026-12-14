@@ -1099,6 +1099,942 @@ export const PETS = [
     "meta": "Kitten · Male · Kanab, UT"
   },
   {
+    "slug": "whippie",
+    "name": "Whippie",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/whippie.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "maxine",
+    "name": "Maxine",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/maxine.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "bundt",
+    "name": "Bundt",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/bundt.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "marble",
+    "name": "Marble",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/marble.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "funfetti",
+    "name": "Funfetti",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/funfetti.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "chiffon",
+    "name": "Chiffon",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/chiffon.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "sponge",
+    "name": "Sponge",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/sponge.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "shortcake",
+    "name": "Shortcake",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/shortcake.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "breed": "Shih Tzu Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/franklin.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "strawberry",
+    "name": "Strawberry",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/strawberry.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "thayer",
+    "name": "Thayer",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/thayer.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "duke",
+    "name": "Duke",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/duke.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "rocket",
+    "name": "Rocket",
+    "breed": "Whippet Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/rocket.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "bolognese",
+    "name": "Bolognese",
+    "breed": "Doberman Pinscher",
+    "type": "Dog",
+    "img": "assets/img/pets/bolognese.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "fizz",
+    "name": "Fizz",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/fizz.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "eitan",
+    "name": "Eitan",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/eitan.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "billie",
+    "name": "Billie",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/billie.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "ella-wags-and-walks",
+    "name": "Ella",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/ella-wags-and-walks.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "tater-tot",
+    "name": "Tater Tot",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/tater-tot.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "duke-wags-and-walks",
+    "name": "Duke",
+    "breed": "Great Pyrenees Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/duke-wags-and-walks.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "scout",
+    "name": "Scout",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/scout.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "stevie",
+    "name": "Stevie",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/stevie.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "horton",
+    "name": "Horton",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/horton.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "wonton",
+    "name": "Wonton",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/wonton.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "gyoza",
+    "name": "Gyoza",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/gyoza.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "criss-cross",
+    "name": "Criss Cross",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/criss-cross.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "thistle",
+    "name": "Thistle",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/thistle.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "carvana",
+    "name": "Carvana",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/carvana.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "violin",
+    "name": "Violin",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/violin.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "shazam",
+    "name": "Shazam",
+    "breed": "Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/shazam.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "rebarka",
+    "name": "Rebarka",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/rebarka.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "cayenne",
+    "name": "Cayenne",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/cayenne.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "cher",
+    "name": "Cher",
+    "breed": "Doberman Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/cher.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "shuffle",
+    "name": "Shuffle",
+    "breed": "Basset Hound Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/shuffle.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "midnight",
+    "name": "Midnight",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/midnight.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "minestrone",
+    "name": "Minestrone",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/minestrone.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "ellen",
+    "name": "Ellen",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/ellen.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "esmerelda",
+    "name": "Esmerelda",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/esmerelda.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "owl",
+    "name": "Owl",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/owl.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "caleb",
+    "name": "Caleb",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/caleb.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "dill",
+    "name": "Dill",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/dill.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "shaggy",
+    "name": "Shaggy",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/shaggy.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "tallulah",
+    "name": "Tallulah",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/tallulah.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "vader",
+    "name": "Vader",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/vader.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "pandora",
+    "name": "Pandora",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/pandora.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "giuseppe",
+    "name": "Giuseppe",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/giuseppe.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "bramble",
+    "name": "Bramble",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/bramble.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "gumball",
+    "name": "Gumball",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/gumball.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "jimothy",
+    "name": "Jimothy",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/jimothy.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "krinkle",
+    "name": "Krinkle",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/krinkle.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "kip",
+    "name": "Kip",
+    "breed": "Spaniel Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/kip.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "darwin",
+    "name": "Darwin",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/darwin.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "owen",
+    "name": "Owen",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/owen.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "pippin",
+    "name": "Pippin",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/pippin.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "igor",
+    "name": "Igor",
+    "breed": "Dachshund Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/igor.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "bear",
+    "name": "Bear",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/bear.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "barnaby",
+    "name": "Barnaby",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/barnaby.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "sloth",
+    "name": "Sloth",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/sloth.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "grizzly",
+    "name": "Grizzly",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/grizzly.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "elephant",
+    "name": "Elephant",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/elephant.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "gecko",
+    "name": "Gecko",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/gecko.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "capybara",
+    "name": "Capybara",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/capybara.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "giraffe",
+    "name": "Giraffe",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/giraffe.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "chick",
+    "name": "Chick",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/chick.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "cub",
+    "name": "Cub",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/cub.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "piglet",
+    "name": "Piglet",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/piglet.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "toucan",
+    "name": "Toucan",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/toucan.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "lemur",
+    "name": "Lemur",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/lemur.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "hippo",
+    "name": "Hippo",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/hippo.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "zebra",
+    "name": "Zebra",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/zebra.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "rhino",
+    "name": "Rhino",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/rhino.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "kangaroo",
+    "name": "Kangaroo",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/kangaroo.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "gorilla",
+    "name": "Gorilla",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/gorilla.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "bobcat",
+    "name": "Bobcat",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/bobcat.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "tiger",
+    "name": "Tiger",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/tiger.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "topo",
+    "name": "Topo",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/topo.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "hoagie",
+    "name": "Hoagie",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/hoagie.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "reece",
+    "name": "Reece",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/reece.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "cosmo-and-miracle",
+    "name": "Cosmo & Miracle",
+    "breed": "Poodle Mix (bonded pair)",
+    "type": "Dog",
+    "img": "assets/img/pets/cosmo-and-miracle.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "frida-wags-and-walks",
+    "name": "Frida",
+    "breed": "French Bulldog",
+    "type": "Dog",
+    "img": "assets/img/pets/frida-wags-and-walks.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "eugene",
+    "name": "Eugene",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/eugene.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "salami",
+    "name": "Salami",
+    "breed": "Dachshund and Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/salami.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "pooh",
+    "name": "Pooh",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/pooh.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "rosalia",
+    "name": "Rosalia",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/rosalia.webp",
+    "status": "Available",
+    "meta": "Senior · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "breed": "Dachshund and Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/vienna.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "bratwurst",
+    "name": "Bratwurst",
+    "breed": "Dachshund and Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/bratwurst.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "effie",
+    "name": "Effie",
+    "breed": "Hound Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/effie.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "cody",
+    "name": "Cody",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/cody.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "clarabelle",
+    "name": "Clarabelle",
+    "breed": "Boxer Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/clarabelle.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "malcolm",
+    "name": "Malcolm",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/malcolm.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "pashmina",
+    "name": "Pashmina",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/pashmina.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "andouille",
+    "name": "Andouille",
+    "breed": "Dachshund and Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/andouille.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "bug-wags-and-walks",
+    "name": "Bug",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/bug-wags-and-walks.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "moxie",
+    "name": "Moxie",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/moxie.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "rotisserie",
+    "name": "Rotisserie",
+    "breed": "Dachshund Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/rotisserie.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "trey",
+    "name": "Trey",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/trey.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "frankie",
+    "name": "Frankie",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/frankie.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "magda",
+    "name": "Magda",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/magda.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "shelby",
+    "name": "Shelby",
+    "breed": "Rottweiler",
+    "type": "Dog",
+    "img": "assets/img/pets/shelby.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "dizzy",
+    "name": "Dizzy",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/dizzy.webp",
+    "status": "Available",
+    "meta": "Young · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "rita",
+    "name": "Rita",
+    "breed": "Pit Bull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/rita.webp",
+    "status": "Available",
+    "meta": "Young · Female · Los Angeles, CA"
+  },
+  {
+    "slug": "sunshine",
+    "name": "Sunshine",
+    "breed": "Labrador Retriever Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/sunshine.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "chance",
+    "name": "Chance",
+    "breed": "Pit Bull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/chance.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Los Angeles, CA"
+  },
+  {
+    "slug": "pretzel",
+    "name": "Pretzel",
+    "breed": "Mixed Breed",
+    "type": "Dog",
+    "img": "assets/img/pets/pretzel.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Los Angeles, CA"
+  },
+  {
     "slug": "cocoa",
     "name": "Cocoa",
     "breed": "Chihuahua",

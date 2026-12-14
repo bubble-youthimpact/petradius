@@ -95,6 +95,35 @@
       if (moreBtn) moreBtn.hidden = visible >= matches;
       typeCounts.forEach(function (el) { el.textContent = perType[el.getAttribute('data-count-type')] || 0; });
     };
+    // Show only the dropdown options that exist for the chosen type (All, Dogs or Cats)
+    var optionTests = [
+      [ageSel, function (card, v) { return card.getAttribute('data-age') === v; }],
+      [shelterSel, function (card, v) { return card.getAttribute('data-shelter') === v; }],
+      [statusSel, function (card, v) { return card.getAttribute('data-status') === v; }],
+      [locSel, function (card, v) {
+        return (v.charAt(0) === 'r' ? card.getAttribute('data-region') : card.getAttribute('data-city')) === v.slice(2);
+      }]
+    ];
+    var syncOptions = function () {
+      var typeCards = cards.filter(function (c) { return !type || c.getAttribute('data-type') === type; });
+      optionTests.forEach(function (pair) {
+        var sel = pair[0], test = pair[1];
+        if (!sel) return;
+        Array.prototype.forEach.call(sel.options, function (opt) {
+          if (!opt.value) return;
+          var ok = typeCards.some(function (c) { return test(c, opt.value); });
+          opt.hidden = !ok;
+          opt.disabled = !ok;
+        });
+        Array.prototype.forEach.call(sel.querySelectorAll('optgroup'), function (g) {
+          var any = Array.prototype.some.call(g.querySelectorAll('option'), function (o) { return !o.disabled; });
+          g.hidden = !any;
+          g.disabled = !any;
+        });
+        var cur = sel.options[sel.selectedIndex];
+        if (cur && cur.disabled) sel.value = '';
+      });
+    };
     // Any filter change starts again from the first page
     var filter = function () { limit = PAGE; render(); };
     if (moreBtn) moreBtn.addEventListener('click', function () {
@@ -110,6 +139,7 @@
       chip.addEventListener('click', function () {
         type = chip.getAttribute('data-type-filter');
         chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+        syncOptions();
         filter();
       });
     });
@@ -124,6 +154,7 @@
       if (locSel) locSel.value = '';
       if (statusSel) statusSel.value = 'available';
       chips.forEach(function (c, i) { c.setAttribute('aria-pressed', i === 0 ? 'true' : 'false'); });
+      syncOptions();
       filter();
     });
   }
