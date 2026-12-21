@@ -2035,6 +2035,357 @@ export const PETS = [
     "meta": "Puppy · Female · Los Angeles, CA"
   },
   {
+    "slug": "27-06125",
+    "name": "27-06125",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06125.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-06107",
+    "name": "27-06107",
+    "breed": "Chihuahua",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06107.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06106",
+    "name": "27-06106",
+    "breed": "Chihuahua",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06106.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06101",
+    "name": "27-06101",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06101.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-06088",
+    "name": "27-06088",
+    "breed": "Dogo Argentino Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06088.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-06077",
+    "name": "27-06077",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06077.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06076",
+    "name": "27-06076",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06076.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06065",
+    "name": "27-06065",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06065.webp",
+    "status": "Available",
+    "meta": "Young · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06058",
+    "name": "27-06058",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06058.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-06049",
+    "name": "27-06049",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06049.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06047",
+    "name": "27-06047",
+    "breed": "Spaniel Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06047.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-06044",
+    "name": "27-06044",
+    "breed": "Doberman Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06044.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-06036",
+    "name": "27-06036",
+    "breed": "Bully Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06036.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-06035",
+    "name": "27-06035",
+    "breed": "Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-06035.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-05985",
+    "name": "27-05985",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05985.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05959",
+    "name": "27-05959",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05959.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05947",
+    "name": "27-05947",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05947.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05946",
+    "name": "27-05946",
+    "breed": "Maltese Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05946.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05925",
+    "name": "27-05925",
+    "breed": "Cane Corso Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05925.webp",
+    "status": "Available",
+    "meta": "Young · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05916",
+    "name": "27-05916",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05916.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-05889",
+    "name": "27-05889",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05889.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05850",
+    "name": "27-05850",
+    "breed": "Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05850.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05842",
+    "name": "27-05842",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05842.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05819",
+    "name": "27-05819",
+    "breed": "Belgian Malinois Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05819.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05768",
+    "name": "27-05768",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05768.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05752",
+    "name": "27-05752",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05752.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-05720",
+    "name": "27-05720",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05720.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05715",
+    "name": "27-05715",
+    "breed": "Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05715.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-05666",
+    "name": "27-05666",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05666.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05664",
+    "name": "27-05664",
+    "breed": "Pitbull",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05664.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05658",
+    "name": "27-05658",
+    "breed": "Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05658.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Downey, CA"
+  },
+  {
+    "slug": "27-05572",
+    "name": "27-05572",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05572.webp",
+    "status": "Available",
+    "meta": "Young · Female · Downey, CA"
+  },
+  {
+    "slug": "27-05366",
+    "name": "27-05366",
+    "breed": "Pitbull",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05366.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05346",
+    "name": "27-05346",
+    "breed": "Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/27-05346.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-05149",
+    "name": "27-05149",
+    "breed": "Domestic Short Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/27-05149.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-04537",
+    "name": "27-04537",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-04537.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-04492",
+    "name": "27-04492",
+    "breed": "Pitbull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-04492.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Downey, CA"
+  },
+  {
+    "slug": "27-04438",
+    "name": "27-04438",
+    "breed": "Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-04438.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
+    "slug": "27-04349",
+    "name": "27-04349",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/27-04349.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Downey, CA"
+  },
+  {
     "slug": "cocoa",
     "name": "Cocoa",
     "breed": "Chihuahua",
