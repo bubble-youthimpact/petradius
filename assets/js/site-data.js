@@ -2386,6 +2386,402 @@ export const PETS = [
     "meta": "Adult · Male · Downey, CA"
   },
   {
+    "slug": "ruffles",
+    "name": "Ruffles",
+    "breed": "Border Collie",
+    "type": "Dog",
+    "img": "assets/img/pets/ruffles.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "ravioli",
+    "name": "Ravioli",
+    "breed": "Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/ravioli.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Sacramento, CA"
+  },
+  {
+    "slug": "spaghetti",
+    "name": "Spaghetti",
+    "breed": "Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/spaghetti.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Sacramento, CA"
+  },
+  {
+    "slug": "rudolph",
+    "name": "Rudolph",
+    "breed": "Doberman Pinscher Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/rudolph.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "greta",
+    "name": "Greta",
+    "breed": "Affenpinscher Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/greta.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "cozette",
+    "name": "Cozette",
+    "breed": "Chihuahua Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/cozette.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "sparky",
+    "name": "Sparky",
+    "breed": "Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/sparky.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "vinca",
+    "name": "Vinca",
+    "breed": "Alaskan Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/vinca.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Sacramento, CA"
+  },
+  {
+    "slug": "tiny-tim",
+    "name": "Tiny Tim",
+    "breed": "Belgian Tervuren and Basset Hound",
+    "type": "Dog",
+    "img": "assets/img/pets/tiny-tim.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "kestral",
+    "name": "Kestral",
+    "breed": "Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/kestral.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "widget",
+    "name": "Widget",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/widget.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "pippy",
+    "name": "Pippy",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/pippy.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Sacramento, CA"
+  },
+  {
+    "slug": "nuri",
+    "name": "Nuri",
+    "breed": "Anatolian Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/nuri.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "tasha",
+    "name": "Tasha",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/tasha.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "lumi",
+    "name": "Lumi",
+    "breed": "Labrador Retriever and Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/lumi.webp",
+    "status": "Available",
+    "meta": "Young · Female · Sacramento, CA"
+  },
+  {
+    "slug": "basil",
+    "name": "Basil",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/basil.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "fat-boy",
+    "name": "Fat Boy",
+    "breed": "Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/fat-boy.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "winter",
+    "name": "Winter",
+    "breed": "Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/winter.webp",
+    "status": "Available",
+    "meta": "Young · Female · Sacramento, CA"
+  },
+  {
+    "slug": "pascal",
+    "name": "Pascal",
+    "breed": "Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/pascal.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "max",
+    "name": "Max",
+    "breed": "Rottweiler and Australian Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/max.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "elliot",
+    "name": "Elliot",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/elliot.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "fabien",
+    "name": "Fabien",
+    "breed": "Rottweiler Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/fabien.webp",
+    "status": "Available",
+    "meta": "Senior · Male · Sacramento, CA"
+  },
+  {
+    "slug": "sable",
+    "name": "Sable",
+    "breed": "Siberian Husky and Labrador Retriever",
+    "type": "Dog",
+    "img": "assets/img/pets/sable.webp",
+    "status": "Available",
+    "meta": "Young · Female · Sacramento, CA"
+  },
+  {
+    "slug": "docker",
+    "name": "Docker",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/docker.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "nessie",
+    "name": "Nessie",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/nessie.webp",
+    "status": "Available",
+    "meta": "Young · Female · Sacramento, CA"
+  },
+  {
+    "slug": "lola",
+    "name": "Lola",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/lola.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "zuzu",
+    "name": "Zuzu",
+    "breed": "Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/zuzu.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "blue",
+    "name": "Blue",
+    "breed": "German Shepherd and Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/blue.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Sacramento, CA"
+  },
+  {
+    "slug": "hyperion",
+    "name": "Hyperion",
+    "breed": "German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/hyperion.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "keirnan",
+    "name": "Keirnan",
+    "breed": "Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/keirnan.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "jurian",
+    "name": "Jurian",
+    "breed": "Siberian Husky and German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/jurian.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "kallon",
+    "name": "Kallon",
+    "breed": "Labrador Retriever and Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/kallon.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "andras",
+    "name": "Andras",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/andras.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "rex",
+    "name": "Rex",
+    "breed": "Boxer Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/rex.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "leapfrog",
+    "name": "Leapfrog",
+    "breed": "Siberian Husky and German Shepherd",
+    "type": "Dog",
+    "img": "assets/img/pets/leapfrog.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "cruz",
+    "name": "Cruz",
+    "breed": "Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/cruz.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "deuce-gorgon",
+    "name": "Deuce Gorgon",
+    "breed": "Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/deuce-gorgon.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "yeti",
+    "name": "Yeti",
+    "breed": "Siberian Husky Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/yeti.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "crescent-moon",
+    "name": "Crescent Moon",
+    "breed": "Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/crescent-moon.webp",
+    "status": "Available",
+    "meta": "Young · Female · Sacramento, CA"
+  },
+  {
+    "slug": "teddy",
+    "name": "Teddy",
+    "breed": "Pit Bull Terrier Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/teddy.webp",
+    "status": "Available",
+    "meta": "Young · Female · Sacramento, CA"
+  },
+  {
+    "slug": "g-i-joe",
+    "name": "G.I. Joe",
+    "breed": "Gordon Setter and Rottweiler",
+    "type": "Dog",
+    "img": "assets/img/pets/g-i-joe.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "skeet-ulrich",
+    "name": "Skeet Ulrich",
+    "breed": "Pit Bull Terrier",
+    "type": "Dog",
+    "img": "assets/img/pets/skeet-ulrich.webp",
+    "status": "Available",
+    "meta": "Young · Male · Sacramento, CA"
+  },
+  {
+    "slug": "elio",
+    "name": "Elio",
+    "breed": "German Shepherd and Siberian Husky",
+    "type": "Dog",
+    "img": "assets/img/pets/elio.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
+    "slug": "aldo",
+    "name": "Aldo",
+    "breed": "German Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/aldo.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Sacramento, CA"
+  },
+  {
     "slug": "cocoa",
     "name": "Cocoa",
     "breed": "Chihuahua",
