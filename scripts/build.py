@@ -57,6 +57,8 @@ SHELTERS = {
                                       "url": "https://bestfriends.org/adopt/adopt-our-sanctuary/dogs"},
     "wags and walks": {"name": "Wags and Walks", "location": "Los Angeles, CA",
                        "url": "https://www.wagsandwalks.org/available-dogs-la"},
+    "seaaca": {"name": "SEAACA", "location": "Downey, CA",
+               "url": "https://www.seaaca.org/adoptions/view-our-animals"},
 }
 
 # Small clean-ups for typos / missing columns in the sheet
@@ -70,7 +72,7 @@ NAME_OVERRIDES = {
     "Harley AND Remi": {"name": "Harley & Remi", "gender": "Male & Female"},
 }
 # Breed words that mark a pet as a cat (everything else is listed as a dog)
-CAT_BREED_WORDS = ("shorthair", "longhair", "medium hair", "himalayan", "siamese", "bobtail")
+CAT_BREED_WORDS = ("shorthair", "short hair", "longhair", "medium hair", "himalayan", "siamese", "bobtail")
 FEATURED = ["aj", "rollie-pollie", "lili", "peppa-pug"]
 # Status column (optional, last column of the sheet): Available, Pending, Adopted, Unavailable...
 STATUS_ORDER = ["Available", "Pending", "Adopted", "Unavailable"]
@@ -506,7 +508,7 @@ def status_badge(pet):
 # City -> region, for the location filter on the Pet Profiles page. Add new cities here.
 REGIONS = {
     "Tustin, CA": "Orange County", "Irvine, CA": "Orange County", "Laguna Beach, CA": "Orange County",
-    "Los Angeles, CA": "Los Angeles County", "Pasadena, CA": "Los Angeles County",
+    "Los Angeles, CA": "Los Angeles County", "Downey, CA": "Los Angeles County", "Pasadena, CA": "Los Angeles County",
     "Redwood City, CA": "Bay Area",
     "Kanab, UT": "Utah",
 }
