@@ -2935,6 +2935,51 @@ export const PETS = [
     "meta": "Young · Male · Agoura Hills, CA"
   },
   {
+    "slug": "muppet",
+    "name": "Muppet",
+    "breed": "Miniature Poodle / Cocker Spaniel Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/muppet.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Van Nuys, CA"
+  },
+  {
+    "slug": "lola-pet-orphans-of-southern-california",
+    "name": "Lola",
+    "breed": "American Bulldog",
+    "type": "Dog",
+    "img": "assets/img/pets/lola-pet-orphans-of-southern-california.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Van Nuys, CA"
+  },
+  {
+    "slug": "smith",
+    "name": "Smith",
+    "breed": "Great Pyrenees",
+    "type": "Dog",
+    "img": "assets/img/pets/smith.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Van Nuys, CA"
+  },
+  {
+    "slug": "kitty",
+    "name": "Kitty",
+    "breed": "Domestic Short Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/kitty.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Van Nuys, CA"
+  },
+  {
+    "slug": "gertie",
+    "name": "Gertie",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/gertie.webp",
+    "status": "Available",
+    "meta": "Young · Female · Van Nuys, CA"
+  },
+  {
     "slug": "cocoa",
     "name": "Cocoa",
     "breed": "Chihuahua",
