@@ -59,6 +59,8 @@ SHELTERS = {
                        "url": "https://www.wagsandwalks.org/available-dogs-la"},
     "bradshaw animal shelter": {"name": "Bradshaw Animal Shelter", "location": "Sacramento, CA",
                                 "url": "https://24petconnect.com/SacramentoCountyAdoptablePets?at=DOG"},
+    "eastwood ranch foundation": {"name": "Eastwood Ranch Foundation", "location": "Agoura Hills, CA",
+                                  "url": "https://eastwoodranch.org/adoptable-pets/"},
     "seaaca": {"name": "SEAACA", "location": "Downey, CA",
                "url": "https://www.seaaca.org/adoptions/view-our-animals"},
 }
@@ -510,7 +512,7 @@ def status_badge(pet):
 # City -> region, for the location filter on the Pet Profiles page. Add new cities here.
 REGIONS = {
     "Tustin, CA": "Orange County", "Irvine, CA": "Orange County", "Laguna Beach, CA": "Orange County",
-    "Los Angeles, CA": "Los Angeles County", "Downey, CA": "Los Angeles County", "Sacramento, CA": "Sacramento County", "Pasadena, CA": "Los Angeles County",
+    "Los Angeles, CA": "Los Angeles County", "Downey, CA": "Los Angeles County", "Agoura Hills, CA": "Los Angeles County", "Sacramento, CA": "Sacramento County", "Pasadena, CA": "Los Angeles County",
     "Redwood City, CA": "Bay Area",
     "Kanab, UT": "Utah",
 }
