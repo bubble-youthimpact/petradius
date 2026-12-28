@@ -2782,6 +2782,159 @@ export const PETS = [
     "meta": "Adult · Male · Sacramento, CA"
   },
   {
+    "slug": "genevieve",
+    "name": "Genevieve",
+    "breed": "Domestic Short Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/genevieve.webp",
+    "status": "Available",
+    "meta": "Young · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "luca",
+    "name": "Luca",
+    "breed": "Domestic Short Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/luca.webp",
+    "status": "Available",
+    "meta": "Young · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "esther",
+    "name": "Esther",
+    "breed": "Domestic Medium Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/esther.webp",
+    "status": "Available",
+    "meta": "Adult · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "beatriz",
+    "name": "Beatriz",
+    "breed": "Domestic Short Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/beatriz.webp",
+    "status": "Available",
+    "meta": "Young · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "marigold-eastwood-ranch-foundation",
+    "name": "Marigold",
+    "breed": "Domestic Short Hair",
+    "type": "Cat",
+    "img": "assets/img/pets/marigold-eastwood-ranch-foundation.webp",
+    "status": "Available",
+    "meta": "Young · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "daniel",
+    "name": "Daniel",
+    "breed": "Pit Bull Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/daniel.webp",
+    "status": "Available",
+    "meta": "Young · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "xavier",
+    "name": "Xavier",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/xavier.webp",
+    "status": "Available",
+    "meta": "Young · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "sadie",
+    "name": "Sadie",
+    "breed": "Australian Shepherd / Saint Bernard Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/sadie.webp",
+    "status": "Available",
+    "meta": "Young · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "maxwell",
+    "name": "Maxwell",
+    "breed": "French Bulldog",
+    "type": "Dog",
+    "img": "assets/img/pets/maxwell.webp",
+    "status": "Available",
+    "meta": "Young · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "sauerkraut",
+    "name": "Sauerkraut",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/sauerkraut.webp",
+    "status": "Available",
+    "meta": "Adult · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "tripp",
+    "name": "Tripp",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/tripp.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "cruz-eastwood-ranch-foundation",
+    "name": "Cruz",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/cruz-eastwood-ranch-foundation.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "sail",
+    "name": "Sail",
+    "breed": "Cattle Dog Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/sail.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "sasha-eastwood-ranch-foundation",
+    "name": "Sasha",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/sasha-eastwood-ranch-foundation.webp",
+    "status": "Available",
+    "meta": "Young · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "gecko-eastwood-ranch-foundation",
+    "name": "Gecko",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/gecko-eastwood-ranch-foundation.webp",
+    "status": "Available",
+    "meta": "Puppy · Female · Agoura Hills, CA"
+  },
+  {
+    "slug": "tumbleweed",
+    "name": "Tumbleweed",
+    "breed": "Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/tumbleweed.webp",
+    "status": "Available",
+    "meta": "Puppy · Male · Agoura Hills, CA"
+  },
+  {
+    "slug": "fozzie",
+    "name": "Fozzie",
+    "breed": "Australian Shepherd Mix",
+    "type": "Dog",
+    "img": "assets/img/pets/fozzie.webp",
+    "status": "Available",
+    "meta": "Young · Male · Agoura Hills, CA"
+  },
+  {
     "slug": "cocoa",
     "name": "Cocoa",
     "breed": "Chihuahua",
